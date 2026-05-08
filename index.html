@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>가족여행 상품권</title>
+
+<style>
+body {
+    font-family: sans-serif;
+    background:#f7f9fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+.ticket {
+    width:350px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+.header {
+    background:#e67e22;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+.body-content {
+    padding:20px;
+}
+.opt {
+    border:1px solid #eee;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+.divider {
+    border-top:1px dashed #ccc;
+    margin:15px 0;
+}
+.btn {
+    display:block;
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    text-decoration:none;
+    border-radius:10px;
+    margin-top:15px;
+}
+.footer {
+    text-align:center;
+    font-size:12px;
+    padding:15px;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="ticket">
+    <div class="header">
+        <h2>가족여행 상품권</h2>
+    </div>
+
+    <div class="body-content">
+
+        <div class="opt">
+            ✈️ 부부 베트남 여행 (4박 5일)
+        </div>
+
+        <div class="opt">
+            👨‍👩‍👧‍👦 6인 국내 가족여행 (3박 4일)
+        </div>
+
+        <div class="divider"></div>
+
+        <p>
+            ※ 모바일 전용 티켓<br>
+            유효기간: 2026년 12월 31일까지
+        </p>
+
+        <!-- ✅ 이게 핵심 (전화 버튼 정상 작동) -->
+        <a href="tel:01086504729" class="btn">
+            📞 예약센터 전화하기
+        </a>
+
+    </div>
+
+    <div class="footer">
+        사랑하는 딸 김세라피나 💛
+    </div>
+</div>
+
+</body>
+</html>
